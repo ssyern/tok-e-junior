@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Use TanStack Start with the main TEJ experience in the home route; its menu scrolls to sections as requested by the business.
+- Keep client-safe booking validation and message composition in src/lib/booking.ts; booking opens the owner's chosen WhatsApp destination rather than storing or automatically sending private details.
+- Store served media as Lovable Assets JSON pointers to keep the source repository lightweight.
