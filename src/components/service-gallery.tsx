@@ -4,14 +4,16 @@ import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/compone
 import aircond from '@/assets/aircond.png.asset.json';
 import elektrik from '@/assets/elektrik.png.asset.json';
 import paip from '@/assets/paip.png.asset.json';
+import tangki from '@/assets/tangki-air.png.asset.json';
 import cctv from '@/assets/cctv.png.asset.json';
 import { whatsappUrl } from '@/lib/booking';
 
 const items = [
   { category: 'Aircond', title: 'Sejukkan ruang anda.', detail: 'Servis, cuci & pemasangan aircond.', image: aircond.url },
-  { category: 'Elektrik', title: 'Terang. Kemas. Selesa.', detail: 'Wiring, plug & troubleshooting elektrik.', image: elektrik.url },
+  { category: 'Elektrik & Wiring', title: 'Terang. Kemas. Selesa.', detail: 'Wiring, plug & troubleshooting elektrik.', image: elektrik.url },
   { category: 'Paip & Maintenance', title: 'Baik pulih, rasa lega.', detail: 'Plumbing, welding & maintenance rumah.', image: paip.url },
   { category: 'CCTV', title: 'Pantau rumah dengan mudah.', detail: 'Pemasangan & penyelenggaraan CCTV.', image: cctv.url },
+  { category: 'Tangki Air', title: 'Tangki terjaga, rumah selesa.', detail: 'Servis tangki air rumah.', image: tangki.url },
 ];
 
 export function ServiceGallery({ category }: { category: string }) {
